@@ -39,12 +39,12 @@ runs:
           --owner ${owner} \
           --git-repo ${repo} \
           --token ${GITHUB_TOKEN} \
-          --release-name-template "{{ .Version }}"
+          --release-name-template "v{{ .Version }}"
 
       ./cr index \
           --owner ${owner} \
           --git-repo ${repo} \
           --token ${GITHUB_TOKEN} \
-          --release-name-template "{{ .Version }}" \
+          --release-name-template "v{{ .Version }}" \
           --index-path ./index.yaml \
           --push
